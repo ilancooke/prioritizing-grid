@@ -1,0 +1,9 @@
+# Ignore Python virtual environment
+.venv/
+
+# Ignore temporary files
+*.pyc
+__pycache__/
+
+# Ignore local app progress and temp data
+ranking_progress.json
